@@ -2,18 +2,18 @@
   "articles": [
     {
       "id": 1,
+      "title": "Căng thẳng Trung Đông, nhiều chuyến bay từ Việt Nam đi quốc tế bị hủy",
+      "summary": "<a href=\"https://dantri.com.vn/kinh-doanh/cang-thang-trung-dong-nhieu-chuyen-bay-tu-viet-nam-di-quoc-te-bi-huy-20270102220052981.htm\"><img src=\"https://cdnphoto.dantri.com.vn/MWX_v4DJav6KFIxF6-WpZ_98yDA=/2027/01/02/hang-hang-khong-emirates-cropped-1798900919747.jpg\" /></a><br />(Dân trí) - Emirates hủy 4 chuyến bay nối Hà Nội, TPHCM với Dubai; Qatar Airways cũng hủy chuyến TPHCM - Doha. Nhiều đường bay khác tại Trung Đông bị gián đoạn do căng thẳng quân sự."
+    },
+    {
+      "id": 2,
       "title": "Hộ kinh doanh phải thông báo tài khoản ngân hàng, ví điện tử trong tháng 1",
       "summary": "<a href=\"https://dantri.com.vn/kinh-doanh/ho-kinh-doanh-phai-thong-bao-tai-khoan-ngan-hang-vi-dien-tu-trong-thang-1-20270102205306650.htm\"><img src=\"https://cdnphoto.dantri.com.vn/D_8URsmUpvh6CEpOF-kOcgU6A3k=/2026/12/26/hang-loat-mat-bang-o-khu-nha-giau-tphcm-bo-trong-chi-chit-bang-quang-cao-1-edited-1750097877631-1788111414031-1798255252304.jpg\" /></a><br />(Dân trí) - Hộ, cá nhân kinh doanh cần hoàn thành việc thông báo doanh thu năm 2026, kê khai thuế và cung cấp thông tin tài khoản ngân hàng, ví điện tử cho cơ quan thuế trong tháng 1."
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "TPHCM muốn hút 5 tỷ USD: Làm gì để kiều bào về trước, dòng vốn theo sau?",
       "summary": "<a href=\"https://dantri.com.vn/kinh-doanh/tphcm-muon-hut-5-ty-usd-lam-gi-de-kieu-bao-ve-truoc-dong-von-theo-sau-20270102201112792.htm\"><img src=\"https://cdnphoto.dantri.com.vn/YIixITX4KwrC0cwZvfUp4sJAOZw=/2027/01/02/tphcm-1-cropped-1798895090402.jpg\" /></a><br />(Dân trí) - TPHCM đặt mục tiêu kết nối 1.000 doanh nghiệp người Việt ở nước ngoài, thu hút 3-5 tỷ USD vốn đầu tư trực tiếp và gián tiếp đến năm 2030. Để hiện thực hóa, thành phố cần những kênh dẫn vốn đủ tin cậy."
-    },
-    {
-      "id": 3,
-      "title": "Cuộc đua AI năm 2027: Dự chi 4.000 tỷ USD giữa nỗi lo sinh lời",
-      "summary": "<a href=\"https://dantri.com.vn/kinh-doanh/cuoc-dua-ai-nam-2027-du-chi-4000-ty-usd-giua-noi-lo-sinh-loi-20270102191950222.htm\"><img src=\"https://cdnphoto.dantri.com.vn/pQWruQMyz9m-GoxbpXyek7Xy1pY=/2027/01/02/1-cropped-1798892160503.jpg\" /></a><br />(Dân trí) - Cuộc đua AI năm 2026 chứng kiến dòng vốn kỷ lục từ OpenAI, Anthropic, SpaceX và chi tiêu toàn cầu hướng tới 4.000 tỷ USD, nhưng kéo theo nhiều lo ngại về sinh lời và an ninh."
     }
   ]
 }
